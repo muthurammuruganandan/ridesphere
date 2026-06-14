@@ -1,0 +1,22 @@
+# Frontend
+frontend/ridesphere-web/node_modules
+frontend/ridesphere-web/dist
+
+# Backend
+backend/ridesphere-api/target
+
+# IDE
+.idea
+.vscode
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
